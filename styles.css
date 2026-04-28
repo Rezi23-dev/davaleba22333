@@ -48,6 +48,7 @@
     flex:1;
     height: 30px;
     padding: 0 10px;
+    outline: none;
 }
 button{
     border: none;
@@ -68,6 +69,11 @@ button:hover{
     width: 100%;
     overflow-y: scroll;
     scrollbar-color: rgb(255, 0, 0) rgb(224, 224, 224);
+}
+
+ul li {
+    display: flex;
+    justify-content: space-between;
 }
 
 
